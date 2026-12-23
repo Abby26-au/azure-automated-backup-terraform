@@ -4,6 +4,8 @@ A backup system built with Terraform. It keeps old versions of files, copies dat
 
 **Tested result:** I deleted a file and restored the correct version in 6.7 minutes, including learning the portal steps.
 
+**Video walkthrough:** [Watch the demo on Loom](https://www.loom.com/share/70047416e33744f59dfcbe8dcc446348)
+
 ## Architecture
 
 ![Architecture diagram](images/architecture.png)
